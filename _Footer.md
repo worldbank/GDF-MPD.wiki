@@ -1,0 +1,1 @@
+The GDF-MPD window is a multi-partner window funded by the Spanish Government, Ministry of Economy, Commerce and Business. The GDF-MPD program is jointly managed by DEC (DECDG, DIME), Poverty and Digital Development Global Practices in technical partnership with the International Telecommunications Union (ITU).
