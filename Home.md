@@ -29,9 +29,9 @@ Global Data Facility Window to Put Mobile Phone Data to Work for Policy
     - Sub-Saharan Africa: [Clauses for a Data Analytics Sharing Agreement](https://contractsfordatacollaboration.org/library/#list-of-all-example-agreements/agreement-details/5eb530e9b7fb0a06c19c546a/))
     - Indonesia: [Contents of MOU Between Statistics Indonesia (National Statistics Agency) and PT. Telekomunikasi Indonesia Tbk(Persero)](https://contractsfordatacollaboration.org/library/#list-of-all-example-agreements/agreement-details/5eb52df55f284d06bcc36f4e/))
 
-### III. Data Infrastructure, Tools, Methods
+### III. Use Cases
 
-### IV. Use Cases By Country
+**Use Cases by Country**
 
 |Country  | Topic | Year | Use Case 
 | ------------- | ------------- | ------------- | ------------- |
@@ -51,6 +51,28 @@ Global Data Facility Window to Put Mobile Phone Data to Work for Policy
 | Singapore | Mobility analysis | 2017 | [here](https://ieeexplore.ieee.org/abstract/document/7755745) |
 | Sweden | Information Society Statistics | 2016-2017 | [here](https://www.itu.int/en/ITU-D/Statistics/Documents/bigdata/Sweden_8Feb2018.pdf) |
 | UAE | Information Society Statistics | 2016-2017 | [here](https://www.itu.int/en/ITU-D/Statistics/Documents/bigdata/United%20Arab%20Emirates.pdf) |
+
+**Use Cases by Sector, Thematic Area**
+
+|Sector/Thematic Area | Use Cases 
+| ------------- | ------------- |
+
+| 
+### IV. Data Infrastructure, Tools, Methods
+
+- Flowkit: An open source online toolkit for accessing, ingesting and processing CDR data [www.flowkit.org](www.flowkit.org)
+    - [Introductory demonstration video](https://www.youtube.com/watch?v=Dn1LXITS6Ns)
+- Code for Producing Aggregates
+    - https://github.com/Flowminder/COVID-19 
+    - https://github.com/worldbank/covid-mobile-data
+
+
+**Useful Articles**
+* [Analyzing large-scale human mobility data: a survey of machine learning methods and applications](https://link.springer.com/article/10.1007/s10115-018-1186-x)
+*[The Empirical Study of Human Mobility: Potentials and Pitfalls of Using Traditional and Digital Data](https://link.springer.com/chapter/10.1007/978-3-031-16624-2_23)
+*[Complete trajectory reconstruction from sparse mobile phone data](https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-019-0206-8)
+*[Origin–destination trips by purpose and time of day inferred from mobile phone data](https://www.sciencedirect.com/science/article/abs/pii/S0968090X1500073X)
+*[Assessing Bias in Smartphone Mobility Estimates in Low Income Countries](https://documents1.worldbank.org/curated/en/387771643342386425/pdf/Assessing-Bias-in-Smartphone-Mobility-Estimates-in-Low-Income-Countries.pdf)
 
 ### V. Recent Multi-Stakeholder MPD for Policy/Statistics Initiatives
 
