@@ -79,6 +79,10 @@ Global Data Facility Window to Put Mobile Phone Data to Work for Policy
     - https://github.com/Flowminder/COVID-19 
     - https://github.com/worldbank/covid-mobile-data
 
+###Computation and Data Storage
+
+* [Note on MPD Data Storage and Compute Requirements](https://github.com/worldbank/GDF-MPD/wiki/Note-on-MPD-Compute,-Storage-Requirements)
+
 
 **Useful Articles**
 * [Analyzing large-scale human mobility data: a survey of machine learning methods and applications](https://link.springer.com/article/10.1007/s10115-018-1186-x)
