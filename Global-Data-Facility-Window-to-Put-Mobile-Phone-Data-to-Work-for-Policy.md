@@ -1,5 +1,3 @@
-Resources
-
 
 ### I. General Knowledge Repositories to support MPD initiatives in Policy and Statistics
 
