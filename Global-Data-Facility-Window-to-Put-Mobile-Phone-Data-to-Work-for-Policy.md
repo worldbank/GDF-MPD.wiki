@@ -91,6 +91,10 @@ Useful Articles
 
 ### V. Safeguards, Ethics, Principles
 
+* [UN Principles on Personal Data Protection and Privacy](https://unsceb.org/principles-personal-data-protection-and-privacy-listing)
+* [GSMA, Mobile Privacy and Big Data Analytics - Privacy Considerations](https://aiforimpacttoolkit.gsma.com/resources/GSMA-report_Mobile-Privacy-and-Big-Data-Analytics-Paper.pdf)
+* [GSMA AI Ethics Principles](https://cdn-01.cmbackbone.net/cd/gsmatraining.admin-agylia.com/df012046c1ab471981a78a74ea8df597/.attachments/alwaysvisible/GSMA%20AI%20Ethics%20Principles%202020.pdf1607517171384%2BGSMA%20AI%20Ethics%20Principles%202020.pdf?)
+* [United Nations Handbook on Privacy Preservation Techniques](https://unstats.un.org/bigdata/task-teams/privacy/UN%20Handbook%20for%20Privacy-Preserving%20Techniques.pdf)
 
 ### VI. Recent Multi-Stakeholder MPD for Policy/Statistics Initiatives
 
