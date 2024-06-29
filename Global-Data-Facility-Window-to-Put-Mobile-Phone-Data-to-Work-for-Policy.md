@@ -69,9 +69,15 @@ Tools for MPD Management, Processing, Analytics
     - [Paper](Case for Reusing MNO Data](https://ec.europa.eu/eurostat/en/web/products-statistical-reports/w/ks-ft-23-001)
 - Flowkit: An open source online toolkit for accessing, ingesting and processing CDR data [www.flowkit.org](www.flowkit.org)
     - [Introductory demonstration video](https://www.youtube.com/watch?v=Dn1LXITS6Ns)
+- [University of Tokyo CDR Analysis Toolkit.](https://github.com/SpatialDataCommons/CDR-analysis-tools-std)
 - Code for Producing Aggregate Measures
     - https://github.com/Flowminder/COVID-19 
     - https://github.com/worldbank/covid-mobile-data
+- Libraires, Packages
+    - [Mobilekit - python library for analyzing mobility data](https://mobilkit.readthedocs.io/en/stable/)
+    - [Bandicoot open source python toolkit to analyze mobile data.](https://cpg.doc.ic.ac.uk/bandicoot/docs/)
+    - [scikit-mobility - mobility analysis in Python.](https://github.com/scikit-mobility/scikit-mobility)
+    - [OpenCellID The world’s largest Open Database of Cell Towers.](https://opencellid.org/#zoom=16&lat=37.77889&lon=-122.41942)
 
 ###Computation and Data Storage
 
@@ -85,7 +91,10 @@ Useful Articles
 * [Origin–destination trips by purpose and time of day inferred from mobile phone data](https://www.sciencedirect.com/science/article/abs/pii/S0968090X1500073X)
 * [Assessing Bias in Smartphone Mobility Estimates in Low Income Countries](https://documents1.worldbank.org/curated/en/387771643342386425/pdf/Assessing-Bias-in-Smartphone-Mobility-Estimates-in-Low-Income-Countries.pdf)
 
-### V. Recent Multi-Stakeholder MPD for Policy/Statistics Initiatives
+### V. Safeguards, Ethics, Principles
+
+
+### VI. Recent Multi-Stakeholder MPD for Policy/Statistics Initiatives
 
 - Eurostat:
     - [Multi-MNO](https://cros.ec.europa.eu/multi-mno-project)
