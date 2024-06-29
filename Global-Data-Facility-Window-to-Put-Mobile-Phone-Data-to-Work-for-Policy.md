@@ -1,4 +1,4 @@
-Global Data Facility Window to Put Mobile Phone Data to Work for Policy
+Resources
 
 
 ### I. General Knowledge Repositories to support MPD initiatives in Policy and Statistics
@@ -51,7 +51,7 @@ Global Data Facility Window to Put Mobile Phone Data to Work for Policy
 |Sector/Thematic Area | Use Cases |
 | ------------- | ------------- | 
 | Displacement and Disaster Statistics |- UNCEBD Handbook: [Displacement and Disaster Statistics](https://unstats.un.org/wiki/display/MPDDS)<br>- [Improved response to disasters and outbreaks by tracking population movements with mobile phone network data: a post-earthquake geospatial study in Haiti](https://pubmed.ncbi.nlm.nih.gov/21918643/)<br> - [Can Mobile Phone Data Improve Emergency Response to Natural Disasters?](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1001085)<br> - [Rapid and Near Real-Time Assessments of Population Displacement Using Mobile Phone Data Following Disasters: The 2015 Nepal Earthquake](https://pubmed.ncbi.nlm.nih.gov/26981327/) |
-| Dynamic Population Mapping |-[UNCEBD Handbook: Dynamic Population Mapping](https://unstats.un.org/wiki/display/MPDDPM)<br>- [Estimating population density distribution from network-based mobile phone data(https://www.researchgate.net/publication/281284626_Estimating_population_density_distribution_from_network-based_mobile_phone_data)<br>- [Remotely measuring populations during a crisis by overlaying two data sources](https://pubmed.ncbi.nlm.nih.gov/25733558/)<br>- [Dynamic denominators: the impact of seasonally varying population numbers on disease incidence estimates](https://pophealthmetrics.biomedcentral.com/articles/10.1186/s12963-016-0106-0)<br>- [Unveiling hidden migration and mobility patterns in climate stressed regions: A longitudinal study of six million anonymous mobile phone users in Bangladesh](https://www.sciencedirect.com/science/article/pii/S0959378016300140)<br>- [Dynamic population mapping using mobile phone data](https://www.mendeley.com/catalogue/b8b47350-5ad1-33eb-9f9c-edcec01fcd47/)<br>- [Quantifying the impact of accessibility on preventive healthcare in sub-Saharan Africa using mobile phone data](https://pubmed.ncbi.nlm.nih.gov/25643101/)|
+| Dynamic Population Mapping |-[UNCEBD Handbook: Dynamic Population Mapping](https://unstats.un.org/wiki/display/MPDDPM)<br>- [Estimating population density distribution from network-based mobile phone data](https://www.researchgate.net/publication/281284626_Estimating_population_density_distribution_from_network-based_mobile_phone_data)<br>- [Remotely measuring populations during a crisis by overlaying two data sources](https://pubmed.ncbi.nlm.nih.gov/25733558/)<br>- [Dynamic denominators: the impact of seasonally varying population numbers on disease incidence estimates](https://pophealthmetrics.biomedcentral.com/articles/10.1186/s12963-016-0106-0)<br>- [Unveiling hidden migration and mobility patterns in climate stressed regions: A longitudinal study of six million anonymous mobile phone users in Bangladesh](https://www.sciencedirect.com/science/article/pii/S0959378016300140)<br>- [Dynamic population mapping using mobile phone data](https://www.mendeley.com/catalogue/b8b47350-5ad1-33eb-9f9c-edcec01fcd47/)<br>- [Quantifying the impact of accessibility on preventive healthcare in sub-Saharan Africa using mobile phone data](https://pubmed.ncbi.nlm.nih.gov/25643101/)|
 | Measuring the Information Society |- UNCEBD Handbook: [Measuring the Information Society](https://unstats.un.org/wiki/display/MPDMIS)<br>- [Big Data for Measuring the Information Society](https://www.itu.int/en/ITU-D/Statistics/Documents/events/wtis2016/BigData_Tiru.pdf)|
 | Migration Statistics | - UNCEBD Handbook: [Migration Statistics](https://unstats.un.org/wiki/display/MPDMS)<br>- [White paper on policy implications of using mobile phone data for migration](https://hummingbird-h2020.eu/images/projectoutput/d6-5-white-paper.pdf)<br>- [Exploring the use of mobile phone data for national migration statistics](https://pubmed.ncbi.nlm.nih.gov/31579302/)<br>- [Leveraging Mobile Phone Data for Migration Flows](https://arxiv.org/abs/2105.14956) |
 | Tourism Statistics | - UNCEBD Handbook: [Tourism Statistics](https://unstats.un.org/wiki/display/MPDTS)<br>- [Big Data Governance: The Case of Mobile Positioning Data for Official Tourism Statistics In Indonesia](https://www.isi-next.org/media/abstracts/ottawa-2023_c7b45184567c98a57ec7191e5da1ed1f.pdf) |
@@ -62,7 +62,7 @@ Global Data Facility Window to Put Mobile Phone Data to Work for Policy
 
 ### IV. Data Infrastructure, Tools, Methods
 
-**Tools for MPD Management, Processing, Analytics**
+Tools for MPD Management, Processing, Analytics
 
 - Eurostat: Common Methodological Framework for Processing MPD data
     - [Github repo](https://github.com/eurostat/multimno)
@@ -78,12 +78,12 @@ Global Data Facility Window to Put Mobile Phone Data to Work for Policy
 * [Note on MPD Data Storage and Compute Requirements](https://github.com/worldbank/GDF-MPD/wiki/Note-on-MPD-Compute,-Storage-Requirements)
 
 
-**Useful Articles**
+Useful Articles
 * [Analyzing large-scale human mobility data: a survey of machine learning methods and applications](https://link.springer.com/article/10.1007/s10115-018-1186-x)
-*[The Empirical Study of Human Mobility: Potentials and Pitfalls of Using Traditional and Digital Data](https://link.springer.com/chapter/10.1007/978-3-031-16624-2_23)
-*[Complete trajectory reconstruction from sparse mobile phone data](https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-019-0206-8)
-*[Origin–destination trips by purpose and time of day inferred from mobile phone data](https://www.sciencedirect.com/science/article/abs/pii/S0968090X1500073X)
-*[Assessing Bias in Smartphone Mobility Estimates in Low Income Countries](https://documents1.worldbank.org/curated/en/387771643342386425/pdf/Assessing-Bias-in-Smartphone-Mobility-Estimates-in-Low-Income-Countries.pdf)
+* [The Empirical Study of Human Mobility: Potentials and Pitfalls of Using Traditional and Digital Data](https://link.springer.com/chapter/10.1007/978-3-031-16624-2_23)
+* [Complete trajectory reconstruction from sparse mobile phone data](https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-019-0206-8)
+* [Origin–destination trips by purpose and time of day inferred from mobile phone data](https://www.sciencedirect.com/science/article/abs/pii/S0968090X1500073X)
+* [Assessing Bias in Smartphone Mobility Estimates in Low Income Countries](https://documents1.worldbank.org/curated/en/387771643342386425/pdf/Assessing-Bias-in-Smartphone-Mobility-Estimates-in-Low-Income-Countries.pdf)
 
 ### V. Recent Multi-Stakeholder MPD for Policy/Statistics Initiatives
 
