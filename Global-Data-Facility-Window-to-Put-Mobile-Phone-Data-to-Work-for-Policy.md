@@ -60,7 +60,11 @@
 
 ### IV. Data Infrastructure, Tools, Methods
 
-Tools for MPD Management, Processing, Analytics
+**Frameworks for Putting MPD to Work in Country Data Systems**
+* [Country Mobile Phone Data Theory of Change](https://github.com/worldbank/GDF-MPD/blob/main/MPD4P%20-%20A%20Theory%20of%20Change%20(14Jun24)%20(1).pdf)
+*  
+
+**Tools for MPD Management, Processing, Analytics**
 
 - Eurostat: Common Methodological Framework for Processing MPD data
     - [Github repo](https://github.com/eurostat/multimno)
@@ -77,11 +81,11 @@ Tools for MPD Management, Processing, Analytics
     - [scikit-mobility - mobility analysis in Python.](https://github.com/scikit-mobility/scikit-mobility)
     - [OpenCellID The world’s largest Open Database of Cell Towers.](https://opencellid.org/#zoom=16&lat=37.77889&lon=-122.41942)
 
-###Computation and Data Storage
+_Computation and Data Storage_
 
 * [Note on MPD Data Storage and Compute Requirements](https://github.com/worldbank/GDF-MPD/wiki/Note-on-MPD-Compute,-Storage-Requirements)
 
-Useful Articles
+_Useful Articles_
 * [Analyzing large-scale human mobility data: a survey of machine learning methods and applications](https://link.springer.com/article/10.1007/s10115-018-1186-x)
 * [The Empirical Study of Human Mobility: Potentials and Pitfalls of Using Traditional and Digital Data](https://link.springer.com/chapter/10.1007/978-3-031-16624-2_23)
 * [Complete trajectory reconstruction from sparse mobile phone data](https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-019-0206-8)
