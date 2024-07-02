@@ -63,7 +63,7 @@
 **Frameworks for Putting MPD to Work in Country Data Systems**
 - [Country Mobile Phone Data Theory of Change](https://github.com/worldbank/GDF-MPD/blob/main/MPD4P%20-%20A%20Theory%20of%20Change%20(14Jun24)%20(1).pdf)
     - [Country MPD TOC Narrative](https://github.com/worldbank/GDF-MPD/blob/main/MPD4P%20-%20Theory%20of%20Change%20Narrative%20(14Jun24)%20(1).pdf)
-* [Country Mobile Phone Data Maturity Framework - High Level](
+* [Country Mobile Phone Data Maturity Framework - Dimensions Summary](https://github.com/worldbank/GDF-MPD/blob/main/GDF-MPD_Maturity%20Framework_DimensionsSummary_v2.1.pdf)
 
 **Tools for MPD Management, Processing, Analytics**
 
