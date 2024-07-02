@@ -5,14 +5,14 @@
 2. UN Committee of Experts on Big Data and Data Science for Official Statistics (UNCEBD): 
      - [Mobile Phone Data Task Team - Web Page](https://unstats.un.org/bigdata/task-teams/mobile-phone/index.cshtml)
      - [Handbook on the use of Mobile Phone Data for Official Statistics](https://unstats.un.org/bigdata/task-teams/mobile-phone/MPD%20Handbook%2020191004.pdf)
-     - See Handbooks in Use Case Section below
+     - (Note: See additional MPD Methodological Guides in Use Case Section below)
      - [MPD for Policy Raising Awareness Video](https://youtu.be/OwO2xoLqLHw)
      - [Registration for MPD Awareness Raising Course](https://learning.officialstatistics.org/enrol/index.php?id=79)
-3. International Telecommunications Union
+3. International Telecommunications Union (ITU)
     - ITU webpage on MPD for SDGs: [Using Mobile Phone Data For Measuring SDGs](https://www.itu.int/en/ITU-D/Statistics/Documents/bigdata/ITU_SDG_case_study.pdf)
     - ITU Academy: MPD Training Course [Mobile phone data | ITU Academy](https://academy.itu.int/training-courses/full-catalogue/mobile-phone-data)
 
-### II. Facilitating Mobile Phone Data Access Arrangements
+### II. Enablers for Mobile Phone Data Access Arrangements
 
 - **Article:** [Guiding principles to maintain public trust in the use of mobile operator data for policy purposes](https://www.cambridge.org/core/journals/data-and-policy/article/guiding-principles-to-maintain-public-trust-in-the-use-of-mobile-operator-data-for-policy-purposes/A4A2A8723151F901F5315279E76F651F)
 - **Examples of data partnership agreements:** 
@@ -23,7 +23,7 @@
 
 ### III. Use Cases
 
-**Use Cases by Country**
+_By Country_
 
 |Country  | Topic | Year | Use Case 
 | ------------- | ------------- | ------------- | ------------- |
@@ -44,7 +44,7 @@
 | Sweden | Information Society Statistics | 2016-2017 | [here](https://www.itu.int/en/ITU-D/Statistics/Documents/bigdata/Sweden_8Feb2018.pdf) |
 | UAE | Information Society Statistics | 2016-2017 | [here](https://www.itu.int/en/ITU-D/Statistics/Documents/bigdata/United%20Arab%20Emirates.pdf) |
 
-**Use Cases by Sector, Thematic Area**
+_By Sector, Thematic Area_
 
 |Sector/Thematic Area | Use Cases |
 | ------------- | ------------- | 
@@ -60,7 +60,7 @@
 
 ### IV. Data Infrastructure, Tools, Methods
 
-**Frameworks for Putting MPD to Work in Country Data Systems**
+**Frameworks for Putting MPD to Work for Policy**
 - [Country Mobile Phone Data Theory of Change](https://github.com/worldbank/GDF-MPD/blob/main/MPD4P%20-%20A%20Theory%20of%20Change%20(14Jun24)%20(1).pdf)
     - [Country MPD TOC Narrative](https://github.com/worldbank/GDF-MPD/blob/main/MPD4P%20-%20Theory%20of%20Change%20Narrative%20(14Jun24)%20(1).pdf)
 * [Country Mobile Phone Data Maturity Framework - Dimensions Summary](https://github.com/worldbank/GDF-MPD/blob/main/GDF-MPD_Maturity%20Framework_DimensionsSummary_v2.1.pdf)
@@ -82,7 +82,7 @@
     - [scikit-mobility - mobility analysis in Python.](https://github.com/scikit-mobility/scikit-mobility)
     - [OpenCellID The world’s largest Open Database of Cell Towers.](https://opencellid.org/#zoom=16&lat=37.77889&lon=-122.41942)
 
-_Computation and Data Storage_
+**High Performance Compute and Data Storage**
 
 * [Note on MPD Data Storage and Compute Requirements](https://github.com/worldbank/GDF-MPD/wiki/Note-on-MPD-Compute,-Storage-Requirements)
 
@@ -93,14 +93,14 @@ _Useful Articles_
 * [Origin–destination trips by purpose and time of day inferred from mobile phone data](https://www.sciencedirect.com/science/article/abs/pii/S0968090X1500073X)
 * [Assessing Bias in Smartphone Mobility Estimates in Low Income Countries](https://documents1.worldbank.org/curated/en/387771643342386425/pdf/Assessing-Bias-in-Smartphone-Mobility-Estimates-in-Low-Income-Countries.pdf)
 
-### V. Safeguards, Ethics, Principles
+### V. MPD Safeguards
 
 * [UN Principles on Personal Data Protection and Privacy](https://unsceb.org/principles-personal-data-protection-and-privacy-listing)
 * [GSMA, Mobile Privacy and Big Data Analytics - Privacy Considerations](https://aiforimpacttoolkit.gsma.com/resources/GSMA-report_Mobile-Privacy-and-Big-Data-Analytics-Paper.pdf)
 * [GSMA AI Ethics Principles](https://cdn-01.cmbackbone.net/cd/gsmatraining.admin-agylia.com/df012046c1ab471981a78a74ea8df597/.attachments/alwaysvisible/GSMA%20AI%20Ethics%20Principles%202020.pdf1607517171384%2BGSMA%20AI%20Ethics%20Principles%202020.pdf?)
 * [United Nations Handbook on Privacy Preservation Techniques](https://unstats.un.org/bigdata/task-teams/privacy/UN%20Handbook%20for%20Privacy-Preserving%20Techniques.pdf)
 
-### VI. Recent Multi-Stakeholder MPD for Policy/Statistics Initiatives
+### VI. Recent Multi-Stakeholder MPD for Policy Initiatives
 
 - Eurostat:
     - [Multi-MNO](https://cros.ec.europa.eu/multi-mno-project)
