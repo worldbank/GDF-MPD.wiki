@@ -71,7 +71,7 @@ Tools for MPD Management, Processing, Analytics
 - Code for Producing Aggregate Measures
     - https://github.com/Flowminder/COVID-19 
     - https://github.com/worldbank/covid-mobile-data
-- Libraires, Packages
+- Libraries, Packages
     - [Mobilekit - python library for analyzing mobility data](https://mobilkit.readthedocs.io/en/stable/)
     - [Bandicoot open source python toolkit to analyze mobile data.](https://cpg.doc.ic.ac.uk/bandicoot/docs/)
     - [scikit-mobility - mobility analysis in Python.](https://github.com/scikit-mobility/scikit-mobility)
@@ -80,7 +80,6 @@ Tools for MPD Management, Processing, Analytics
 ###Computation and Data Storage
 
 * [Note on MPD Data Storage and Compute Requirements](https://github.com/worldbank/GDF-MPD/wiki/Note-on-MPD-Compute,-Storage-Requirements)
-
 
 Useful Articles
 * [Analyzing large-scale human mobility data: a survey of machine learning methods and applications](https://link.springer.com/article/10.1007/s10115-018-1186-x)
