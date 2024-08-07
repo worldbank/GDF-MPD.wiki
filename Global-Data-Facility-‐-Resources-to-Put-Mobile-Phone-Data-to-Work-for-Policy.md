@@ -100,7 +100,7 @@ _Useful Articles_
 * [GSMA AI Ethics Principles](https://cdn-01.cmbackbone.net/cd/gsmatraining.admin-agylia.com/df012046c1ab471981a78a74ea8df597/.attachments/alwaysvisible/GSMA%20AI%20Ethics%20Principles%202020.pdf1607517171384%2BGSMA%20AI%20Ethics%20Principles%202020.pdf?)
 * [United Nations Handbook on Privacy Preservation Techniques](https://unstats.un.org/bigdata/task-teams/privacy/UN%20Handbook%20for%20Privacy-Preserving%20Techniques.pdf)
 
-### VI. Recent Multi-Stakeholder MPD for Policy Initiatives
+### VI. Active Multi-Stakeholder MPD for Policy Initiatives
 
 - Eurostat:
     - [Multi-MNO](https://cros.ec.europa.eu/multi-mno-project)
