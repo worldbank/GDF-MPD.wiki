@@ -1,5 +1,5 @@
 
-### I. General Knowledge Repositories to support MPD initiatives in Policy and Statistics
+### I. MPD for Policy and Statistics - Knowledge Repositories 
 
 1. Flowminder Knowledge Center: [Flowgeek.org](https://www.flowgeek.org/)
 2. UN Committee of Experts on Big Data and Data Science for Official Statistics (UNCEBD): 
@@ -93,7 +93,7 @@ _Useful Articles_
 * [Origin–destination trips by purpose and time of day inferred from mobile phone data](https://www.sciencedirect.com/science/article/abs/pii/S0968090X1500073X)
 * [Assessing Bias in Smartphone Mobility Estimates in Low Income Countries](https://documents1.worldbank.org/curated/en/387771643342386425/pdf/Assessing-Bias-in-Smartphone-Mobility-Estimates-in-Low-Income-Countries.pdf)
 
-### V. MPD Safeguards
+### V. MPD Institutional Safeguards
 
 * [UN Principles on Personal Data Protection and Privacy](https://unsceb.org/principles-personal-data-protection-and-privacy-listing)
 * [GSMA, Mobile Privacy and Big Data Analytics - Privacy Considerations](https://aiforimpacttoolkit.gsma.com/resources/GSMA-report_Mobile-Privacy-and-Big-Data-Analytics-Paper.pdf)
@@ -112,3 +112,8 @@ _Useful Articles_
     - [UNECE position statement, 2022](https://unece.org/sites/default/files/2022-11/G2246239.pdf)
     - [UNECLAC declaration statement, 2023](https://cea.cepal.org/12/en/documents/statement-use-data-held-private-sector-purposes-official-statistics)
     - [UNCEBD - Mobile Phone Data Task Team](https://unstats.un.org/bigdata/task-teams/mobile-phone/index.cshtml)
+
+### VII. MPD Training Materials
+
+- [GDF-MPD Training Curriculum](https://github.com/worldbank/GDF-MPD/blob/main/TechnicalTrainingCurriculum_v.1.0_02Sept24_External.pdf)
+ 
