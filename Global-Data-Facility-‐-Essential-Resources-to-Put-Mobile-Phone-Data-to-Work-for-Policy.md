@@ -58,7 +58,7 @@ _By Sector, Thematic Area_
 | Disease Tracking | - [Using Mobile Phone Data to Predict the Spatial Spread of Cholera, Scientific Reports](https://www.nature.com/articles/srep08923)<br> - [Containing the ebola outbreak - the potential and challenge of mobile network data](https://pubmed.ncbi.nlm.nih.gov/25642369/)<br> - [The use of mobile phone data for the estimation of the travel patterns and imported Plasmodium falciparum rates among Zanzibar residents, Malaria Journal](https://malariajournal.biomedcentral.com/articles/10.1186/1475-2875-8-287)<br>- [Quantifying seasonal population fluxes driving rubella transmission dynamics using mobile phone data](https://pubmed.ncbi.nlm.nih.gov/26283349/)<br>- [Association between mobility, non-pharmaceutical interventions, and COVID-19 transmission in Ghana: A modelling study using mobile phone data](https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0000502)<br> - [Countrywide population movement monitoring using mobile devices generated (big) data during the COVID-19 crisis](https://www.nature.com/articles/s41598-021-81873-6)|
 
 
-### IV. Data Infrastructure, Tools, Methods
+### IV. Frameworks, Practical Tools, Data Infrastructure, MPD Methods
 
 **Frameworks for Putting MPD to Work for Policy**
 - [Country Mobile Phone Data Theory of Change](https://github.com/worldbank/GDF-MPD/blob/main/MPD4P%20-%20A%20Theory%20of%20Change%20(14Jun24)%20(1).pdf)
