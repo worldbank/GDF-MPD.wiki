@@ -77,6 +77,7 @@ _By Sector, Thematic Area_
 - Code for Producing Aggregate Measures
     - https://github.com/Flowminder/COVID-19 
     - https://github.com/worldbank/covid-mobile-data
+    - https://global-policy-lab.github.io/cider-documentation/quickstart/installation.html
 - Repo, Libraries, Packages
     - [Tools for movement analysis](https://github.com/anitagraser/movement-analysis-tools)
     - [Mobilekit - python library for analyzing mobility data](https://mobilkit.readthedocs.io/en/stable/)
