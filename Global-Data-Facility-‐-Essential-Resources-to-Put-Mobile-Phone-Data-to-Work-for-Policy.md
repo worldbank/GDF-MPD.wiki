@@ -120,5 +120,5 @@ _Useful Articles_
 
 - [GDF-MPD Training Curriculum](https://github.com/worldbank/GDF-MPD/blob/main/TechnicalTrainingCurriculum_v.1.0_02Sept24_External.pdf)
 - [GDF-MPD Workshop Learning Journal - English](https://github.com/worldbank/GDF-MPD/blob/main/Learning%20Journal%20FINAL_corrected%20-%20ENGLISH%20-%204Oct24.pdf
-- [GDF-MPD Workshop Learning Journal - French(
+- [GDF-MPD Workshop Learning Journal - French](https://github.com/worldbank/GDF-MPD/blob/main/Learning%20Journal%20FINAL-%20FRENCH%20-%204Oct24.pdf)
  
