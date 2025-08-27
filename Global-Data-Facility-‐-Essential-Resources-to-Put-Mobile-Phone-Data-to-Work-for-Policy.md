@@ -42,6 +42,7 @@ _By Country_
 | Sierra Leone* | Covid mobility restrictions analysis | 2020 | [here](https://www.flowminder.org/resources/publications-reports/covid-19-supporting-the-government-of-sierra-leone-with-mobility-data/) |
 | Singapore | Mobility analysis | 2017 | [here](https://ieeexplore.ieee.org/abstract/document/7755745) |
 | Sweden | Information Society Statistics | 2016-2017 | [here](https://www.itu.int/en/ITU-D/Statistics/Documents/bigdata/Sweden_8Feb2018.pdf) |
+| Turkey | Displacement | 2025 | [here](https://webspace.science.uu.nl/~salah006/aydogdu25epj.pdf)|
 | UAE | Information Society Statistics | 2016-2017 | [here](https://www.itu.int/en/ITU-D/Statistics/Documents/bigdata/United%20Arab%20Emirates.pdf) |
 
 _By Sector, Thematic Area_
