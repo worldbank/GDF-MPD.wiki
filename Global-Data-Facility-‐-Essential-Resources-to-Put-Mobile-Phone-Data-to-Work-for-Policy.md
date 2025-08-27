@@ -64,6 +64,7 @@ _By Sector, Thematic Area_
 - [Country Mobile Phone Data Theory of Change](https://github.com/worldbank/GDF-MPD/blob/main/MPD4P%20-%20A%20Theory%20of%20Change%20(14Jun24)%20(1).pdf)
     - [Country MPD TOC Narrative](https://github.com/worldbank/GDF-MPD/blob/main/MPD4P%20-%20Theory%20of%20Change%20Narrative%20(14Jun24)%20(1).pdf)
 * [Country Mobile Phone Data Maturity Framework - Dimensions Summary](https://github.com/worldbank/GDF-MPD/blob/main/GDF-MPD_Maturity%20Framework_DimensionsSummary_v2.1.pdf)
+* [Country Mobile Phone Data Maturity Framework - Full excel version] (Country-Level_MaturityAssessmentFramework+Tool_MPD4Policy_27Aug25.xlsx)
 * [Country Scenarios for MPD Country Maturity and Theory of Change](https://github.com/worldbank/GDF-MPD/blob/main/Unlocking%20the%20Potential%20of%20Mobile%20Phone%20Data%20-%204Mar25%20UNSC%20Side%20Event%20-%20Scenarios%20%2B%20Answer%20sheets_.pdf)
 
 **Tools for MPD Management, Processing, Analytics**
