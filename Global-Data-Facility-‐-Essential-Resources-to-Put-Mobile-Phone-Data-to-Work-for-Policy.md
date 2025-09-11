@@ -37,6 +37,7 @@ _By Country_
 | Haiti | Covid mobility restrictions analysis | 2020 | [here](https://www.flowminder.org/resources/publications-reports/covid-19-haiti-report-june-2020-privacy-conscious-data-analytics-to-support-the-covid-19-response-in-haiti/) |
 | Haiti | Population movement induced by gang violence | 2023, 2024 | [here](https://www.flowminder.org/media/uu1nsyy5/report-haiti-gang-violence-august-2023_report1_eng.pdf) |
 | Indonesia | Tourism Statistics | 2019 | [here](https://unstats.un.org/bigdata/events/2019/tbilisi/presentations/Session%200/The%20Use%20of%20MPD_Human%20Mobility%20Project%201.0.pdf) |
+| Mexico | Disaster Response | 2014 | [here](https://ieeexplore.ieee.org/document/6970293)
 | Namibia | Covid mobility restrictions analysis | 2020 | [here](https://www.flowminder.org/resources/publications-reports/covid-19-supporting-the-government-of-namibia-with-mobility-data/) |
 | Philippines | Information Society Statistics | 2016-2017 | [here](https://www.itu.int/en/ITU-D/Statistics/Documents/bigdata/Philippines.pdf) |
 | Sierra Leone* | Covid mobility restrictions analysis | 2020 | [here](https://www.flowminder.org/resources/publications-reports/covid-19-supporting-the-government-of-sierra-leone-with-mobility-data/) |
